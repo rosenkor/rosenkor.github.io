@@ -4,7 +4,7 @@ Welcome to the repository for my personal website, [rosenkor.github.io](https://
 
 ## Overview
 
-- **Education**: Second-year Ph.D. student in Computer Science at Tulane University. B.A. in Computer Science and Political Science with a Statistics concentration from Grinnell College.
+- **Education**: Third-year Ph.D. student in Computer Science at Tulane University. B.A. in Computer Science and Political Science with a Statistics concentration from Grinnell College.
 - **Research**: Applying machine learning to legal systems, with prior experience using Large Language Models for sociopolitical analysis and AI applications in high-energy physics.
 - **Interests**: Machine learning, natural language processing, AI ethics, fairness in AI, explainable AI, causal inference, and the intersection of AI and law.
 
