@@ -1,4 +1,4 @@
-- name: GapWise: Location-Aware Campus Scheduling and Activity Recommendation Prototype
+- name: "GapWise: Location-Aware Campus Scheduling and Activity Recommendation Prototype"
   id: gapwise
   description: >
     Designed and developed an interactive, high-fidelity, location-aware scheduling prototype that helps Tulane
@@ -90,7 +90,6 @@
     every seed. Documented the algorithms, theoretical proofs, ablation studies, statistical analysis,
     robustness experiments, and limitations in a 40-page research paper.
   date: Fall 2026
-  link: https://gap-wise-rose.vercel.app/
   image: /assets/img/toroagent.jpg
   tech:
     - Python
