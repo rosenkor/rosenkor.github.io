@@ -90,6 +90,7 @@
     every seed. Documented the algorithms, theoretical proofs, ablation studies, statistical analysis,
     robustness experiments, and limitations in a 40-page research paper.
   date: Fall 2026
+  link: https://gap-wise-rose.vercel.app/
   image: /assets/img/toroagent.jpg
   tech:
     - Python
