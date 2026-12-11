@@ -1,3 +1,113 @@
+- name: GapWise: Location-Aware Campus Scheduling and Activity Recommendation Prototype
+  id: gapwise
+  description: >
+    Designed and developed an interactive, high-fidelity, location-aware scheduling prototype that helps Tulane
+    University students determine which activities are feasible between fixed commitments without compromising
+    punctuality, flexibility, or user autonomy. Grounded the design in mixed-methods user research comprising six
+    semi-structured interviews and 21 consenting survey respondents, using Python for descriptive statistical analysis
+    and exploratory thematic coding across eight qualitative categories. Identified that 83.3% of respondents (10/12)
+    sometimes or often postponed activities because of insufficient gap time, while 88.9% (8/9) of respondents
+    confident in estimating campus travel times still avoided activities because of location constraints. Translated
+    these findings into six user requirements, two hierarchical task analyses, and three research-informed student
+    personas. Compared map-centric, calendar-centric, and list-centric low-fidelity prototypes before integrating
+    their respective strengths into a responsive React and TypeScript high-fidelity prototype with five synchronized
+    application views. Implemented a constraint-based recommendation engine that evaluates activity duration, setup
+    overhead, walking times, arrival buffers, deadlines, required availability windows, and alternative activity
+    locations. Developed a weighted ranking heuristic incorporating urgency, priority, walking detours, temporal
+    preferences, energy requirements, and remaining scheduling capacity, classifying recommendations as Comfortable,
+    Tight, or Doesn't Fit using explicit feasibility thresholds. Integrated geospatial data for 17 campus locations
+    using OpenStreetMap, precomputed pedestrian routes, a pairwise walking-time matrix, GeoJSON, and interactive
+    MapLibre GL maps with synchronized activity markers, route visualization, and textual fallback itineraries.
+    Implemented multi-activity scheduling, commitment-specific arrival buffers, configurable walking speeds,
+    recurring commitments, overlap detection, alternative-gap searches, reversible state transitions, and schedule
+    reconciliation that preserves existing assignments while identifying newly infeasible plans after cancellations
+    or delays. Consolidated time calculations into a shared timeline engine that distinguishes elapsed time,
+    planned activities, walking, waiting, reserved buffers, and remaining availability across application views.
+    Conducted a four-evaluator assessment using Nielsen's ten usability heuristics, consolidating 31 reported
+    issues into 19 distinct usability problems and addressing 18 through iterative prototype revisions.
+    Established automated unit, desktop, mobile, and accessibility testing using the Node.js test runner,
+    Playwright, and axe-core. Designed the formative usability testing protocol for three Tulane students across
+    two evaluation rounds, finding that all participants correctly understood usable time and that the two System
+    Usability Scale respondents scored 82.5 and 77.5 (mean = 80.0). Deployed the functional high-fidelity prototype
+    through Vercel, supporting reproducible persona-based scenarios, simulated schedules, and session-local state
+    without requiring user accounts, personal calendar connections, or device-location permissions.
+  date: Fall 2026
+  link: https://gap-wise-rose.vercel.app/
+  image: /assets/img/gapwise.png
+  tech:
+    - TypeScript
+    - React
+    - JavaScript
+    - Python
+    - HTML
+    - CSS
+    - Tailwind CSS
+    - Vite
+    - Node.js
+    - MapLibre GL JS
+    - OpenStreetMap
+    - OpenFreeMap
+    - Nominatim API
+    - GeoJSON
+    - Lucide React
+    - Playwright
+    - axe-core
+    - Figma Make
+    - Qualtrics
+    - Vercel
+    - pnpm
+    - GNU Make
+
+
+- name: "ToroAgent: Designing a Bilateral Negotiation Agent for Preference Concealment"
+  id: toroagent
+  description: >
+    Designed and evaluated an autonomous bilateral negotiation agent for the 2026 Automated Negotiation
+    League (ANL), optimizing agreement utility and preference concealment under incomplete information.
+    Adopted the Bidding, Opponent Modeling, and Acceptance (BOA) architecture and diagnosed weaknesses
+    in SBDANL, an ANL finalist, through analysis of 720 negotiations, finding that 35.7% of accepted
+    agreements were inferior to previous opponent offers. Developed five incremental algorithmic
+    modifications: history-dependent late acceptance, delayed Boulware concession, early-offer-weighted
+    frequency estimation, a deadline-adaptive concession exponent e = min(N, 150), and a historical
+    best-offer floor with conditional offer repetition. Established five mathematical propositions,
+    two lemmas, and a corollary formalizing individual rationality, proposal guarantees, acceptance
+    bounds, concession-phase complexity, and opponent-model accuracy requirements. Built a reproducible
+    experimental framework supporting negotiation domains of 5 to 7,200 outcomes, deadlines of 20 to
+    1,000 rounds, 23 opponent configurations, counterbalanced turn orders, offer-level logging, and
+    paired statistical comparisons. Increased mean negotiation scores from 0.970 to 1.214 (+25.2%)
+    against the main opponent group and from 0.806 to 1.078 (+33.7%) against the secondary group,
+    with agreement advantage improving by 54.0%. Reduced inferior accepted agreements from 35.7%
+    to 13.6% without initially sacrificing agreement rates. Compared frequency-based opponent modeling
+    against ToroBayes, a Bayesian particle model maintaining 1,000 utility hypotheses, and ToroPrior,
+    a Mirage-inspired prior-shrinkage model combining observed offer frequencies with cooperative
+    or competitive preference estimates derived from the agent's own utility function. ToroPrior
+    increased opponent-model accuracy from 0.726 to 0.798 on the main group and from 0.737 to
+    0.852 on the secondary group, outperforming frequency estimation against 22 of 23 opponents.
+    Conducted a five-seed, 20-agent round-robin evaluation comprising 22,800 bilateral negotiations,
+    where ToroPrior achieved the highest mean score (1.068), ahead of the official ANL winner
+    Mirage (1.049), although the difference was not statistically significant. ToroPrior finished
+    first in three of five seeds, while ToroAgent ranked third overall and SBDANL ranked last in
+    every seed. Documented the algorithms, theoretical proofs, ablation studies, statistical analysis,
+    robustness experiments, and limitations in a 40-page research paper.
+  date: Fall 2026
+  image: /assets/img/toroagent.jpg
+  tech:
+    - Python
+    - NegMAS
+    - NumPy
+    - pandas
+    - SciPy
+    - Matplotlib
+    - BOA Architecture
+    - Stacked Alternating Offers Protocol
+    - Boulware Concession Strategy
+    - Linear Additive Utility Models
+    - Frequency-Based Opponent Modeling
+    - Deadline-Adaptive Concession
+    - Bayesian Particle Filtering
+    - Sequential Monte Carlo
+    - Prior-Shrinkage Opponent Modeling
+
 - name: Do Disasters Delay Justice? Federal Court Case Duration Analysis
   id: disaster-court-duration
   description: >
